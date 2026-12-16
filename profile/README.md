@@ -32,6 +32,23 @@
   </tr>
 </table>
 
+<details>
+<summary><strong>Sprawdź nasz katalog rozwiązań (18)</strong></summary>
+
+**[Insoft](https://coma.tychy.pl/rozwiazanie/insoft/)**
+
+[PC-Market](https://coma.tychy.pl/rozwiazanie/pc-market/) · [PC-POS](https://coma.tychy.pl/rozwiazanie/pc-pos/) · [PC-Gastronom](https://coma.tychy.pl/rozwiazanie/pc-gastronom/) · [Mini-Market](https://coma.tychy.pl/rozwiazanie/mini-market/) · [Konsola Kupca](https://coma.tychy.pl/rozwiazanie/konsola-kupca/) · [PC-Loyalty](https://coma.tychy.pl/rozwiazanie/pc-loyalty/) · [Mobilny Magazynier](https://coma.tychy.pl/rozwiazanie/mobilny-magazynier/)
+
+**[Drukarki fiskalne / Kasy fiskalne](https://coma.tychy.pl/rozwiazania/?1044731662=14)**
+
+[Drukarki fiskalne](https://coma.tychy.pl/rozwiazanie/drukarki-fiskalne/) · [ELZAB](https://coma.tychy.pl/rozwiazanie/elzab/) · [POSNET](https://coma.tychy.pl/rozwiazanie/posnet/) · [NOVITUS](https://coma.tychy.pl/rozwiazanie/novitus/) · [NOVITUS NEXT PRO](https://coma.tychy.pl/rozwiazanie/novitus-next-pro/)
+
+**[Rozwiązania](https://coma.tychy.pl/rozwiazania/)**
+
+[Elektroniczne cenówki](https://coma.tychy.pl/rozwiazanie/elektroniczne-cenowki-esl/) · [Kasy samoobsługowe (SCO)](https://coma.tychy.pl/rozwiazanie/kasy-samoobslugowe/) · [Wagi DIGI](https://coma.tychy.pl/rozwiazanie/wagi-digi/) · [Monitoring](https://coma.tychy.pl/rozwiazanie/monitoring/) · [ESET](https://coma.tychy.pl/rozwiazanie/eset/)
+
+</details>
+
 ## Kontakt
 
 <p align="center">
