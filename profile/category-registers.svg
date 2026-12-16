@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="90" viewBox="0 0 800 90">
+<defs>
+<linearGradient id="ink" x2=".3" y2="1"><stop stop-color="#416684"/><stop offset="1" stop-color="#112c46"/></linearGradient>
+<linearGradient id="blue" x2=".75" y2="1"><stop stop-color="#20c8ff"/><stop offset="1" stop-color="#0068ad"/></linearGradient>
+<linearGradient id="paper" x2=".2" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#cee8fa"/></linearGradient>
+<linearGradient id="tint"><stop stop-color="#eff8ff" offset=".45"/><stop stop-color="#d0edff" offset="1"/></linearGradient>
+<pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1.2" fill="#459ace" opacity=".35"/></pattern>
+</defs>
+<style>text{font-family:Segoe UI,Arial,sans-serif;font-weight:600;font-size:21px}.count{font-size:14px}@media(max-width:600px){.name{font-size:26px}.badge{transform:translate(480px,0)}}@media(max-width:430px){.name{font-size:34px}.badge{display:none}.side{display:none}.center{transform:translate(69px,0)}}</style>
+<rect width="800" height="90" rx="8" fill="url(#tint)"/><rect x="525" width="275" height="90" rx="8" fill="url(#dots)"/>
+<text class="name" x="22" y="46" dominant-baseline="middle" fill="#1f2328">Drukarki fiskalne / Kasy fiskalne</text>
+<g class="badge" transform="translate(367 0)"><circle cx="0" cy="45" r="14" fill="#fff"/><text class="count" x="0" y="46" text-anchor="middle" dominant-baseline="middle" fill="#4a6179">5</text></g>
+<g class="side"><g transform="translate(564 23) scale(0.75) rotate(-8 56 38)">
+<circle cx="56" cy="37" r="35" fill="#e1f4ff"/>
+<circle cx="17" cy="26" r="2.7" fill="#26b9f4"/><circle cx="95" cy="48" r="2" fill="#0095d1"/>
+<ellipse cx="56" cy="66" rx="39" ry="3.5" fill="#448dbc" opacity=".22"/>
+<rect x="30" y="15" width="50" height="23" rx="3" fill="url(#ink)"/><rect x="34" y="19" width="42" height="12" rx="3" fill="#8de6ff"/><path d="M24 33h64l6 17H18Z" fill="url(#blue)"/><rect x="18" y="49" width="76" height="15" rx="4" fill="url(#ink)"/><rect x="24" y="53" width="63" height="4" rx="2" fill="#67d6ed"/><rect x="33" y="36" width="5" height="4" rx="1" fill="url(#blue)"/><rect x="40" y="36" width="5" height="4" rx="1" fill="#b5def1"/><rect x="47" y="36" width="5" height="4" rx="1" fill="#b5def1"/><rect x="54" y="36" width="5" height="4" rx="1" fill="#b5def1"/><rect x="61" y="36" width="5" height="4" rx="1" fill="url(#blue)"/><rect x="68" y="36" width="5" height="4" rx="1" fill="#b5def1"/><rect x="75" y="36" width="5" height="4" rx="1" fill="#b5def1"/><rect x="33" y="42" width="5" height="4" rx="1" fill="#b5def1"/><rect x="40" y="42" width="5" height="4" rx="1" fill="url(#blue)"/><rect x="47" y="42" width="5" height="4" rx="1" fill="#b5def1"/><rect x="54" y="42" width="5" height="4" rx="1" fill="#b5def1"/><rect x="61" y="42" width="5" height="4" rx="1" fill="#b5def1"/><rect x="68" y="42" width="5" height="4" rx="1" fill="url(#blue)"/><rect x="75" y="42" width="5" height="4" rx="1" fill="#b5def1"/><rect x="19" y="60" width="74" height="5" rx="3" fill="url(#ink)"/>
+</g><g transform="translate(690 23) scale(0.75) rotate(8 56 38)">
+<circle cx="56" cy="37" r="35" fill="#e1f4ff"/>
+<circle cx="17" cy="26" r="2.7" fill="#26b9f4"/><circle cx="95" cy="48" r="2" fill="#0095d1"/>
+<ellipse cx="56" cy="66" rx="39" ry="3.5" fill="#448dbc" opacity=".22"/>
+<rect x="32" y="52" width="48" height="13" rx="3" fill="url(#ink)"/><rect x="26" y="9" width="60" height="49" rx="5" fill="url(#ink)"/><rect x="30" y="13" width="52" height="39" rx="3" fill="url(#paper)"/><rect x="30" y="13" width="52" height="7" rx="3" fill="url(#blue)"/><rect x="34" y="23" width="9" height="7" rx="1" fill="url(#blue)"/><rect x="45" y="23" width="9" height="7" rx="1" fill="#b5def1"/><rect x="56" y="23" width="9" height="7" rx="1" fill="#b5def1"/><rect x="67" y="23" width="9" height="7" rx="1" fill="#b5def1"/><rect x="34" y="32" width="9" height="7" rx="1" fill="url(#blue)"/><rect x="45" y="32" width="9" height="7" rx="1" fill="#b5def1"/><rect x="56" y="32" width="9" height="7" rx="1" fill="#b5def1"/><rect x="67" y="32" width="9" height="7" rx="1" fill="#b5def1"/><rect x="34" y="41" width="9" height="7" rx="1" fill="url(#blue)"/><rect x="45" y="41" width="9" height="7" rx="1" fill="#b5def1"/><rect x="56" y="41" width="9" height="7" rx="1" fill="#b5def1"/><rect x="67" y="41" width="9" height="7" rx="1" fill="#b5def1"/><path d="M42 59h28" fill="none" stroke="#4cccf4" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+</g></g>
+<g class="center"><g transform="translate(610 10) scale(0.99) rotate(0 56 38)">
+<circle cx="56" cy="37" r="35" fill="#e1f4ff"/>
+<circle cx="17" cy="26" r="2.7" fill="#26b9f4"/><circle cx="95" cy="48" r="2" fill="#0095d1"/>
+<ellipse cx="56" cy="66" rx="39" ry="3.5" fill="#448dbc" opacity=".22"/>
+<path d="M24 43l9-15h45l10 15v20H24Z" fill="url(#ink)"/>
+<path d="M25 43l9-15h44l9 15" fill="#587b97"/>
+<path d="M33 37h45" stroke="#0a263e" stroke-width="4" stroke-linecap="round"/>
+<path d="M39 37Q39 20 33 8l5 2 4-2 4 2 4-2 4 2 4-2 4 2 4-2q7 12 7 29Z" fill="url(#paper)" stroke="#aeccdf"/>
+<path d="M43 15h13m-12 5h9m5 0h5m-18 4h8m6 0h5" stroke="#567d9d" stroke-width="1.6"/>
+<path d="M46 30h19" stroke="#23435c" stroke-dasharray="2 1 1 2" stroke-width="4"/>
+<rect x="24" y="43" width="64" height="22" rx="4" fill="url(#ink)"/><rect x="30" y="49" width="35" height="9" rx="2" fill="url(#blue)"/>
+<circle cx="80" cy="53" r="2" fill="#51e5da"/>
+</g></g>
+</svg>
