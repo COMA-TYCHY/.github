@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="76" viewBox="0 0 112 76">
+<defs>
+<linearGradient id="ink" x2=".3" y2="1"><stop stop-color="#416684"/><stop offset="1" stop-color="#112c46"/></linearGradient>
+<linearGradient id="blue" x2=".75" y2="1"><stop stop-color="#20c8ff"/><stop offset="1" stop-color="#0068ad"/></linearGradient>
+<linearGradient id="paper" x2=".2" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#cee8fa"/></linearGradient>
+</defs>
+<circle cx="56" cy="37" r="35" fill="#e1f4ff"/>
+<circle cx="17" cy="26" r="2.7" fill="#26b9f4"/><circle cx="95" cy="48" r="2" fill="#0095d1"/>
+<ellipse cx="56" cy="66" rx="39" ry="3.5" fill="#448dbc" opacity=".22"/>
+<rect x="22" y="37" width="8" height="28" rx="2" fill="url(#ink)"/>
+<path d="M27 53h21l10-17" fill="none" stroke="#395f7e" stroke-width="6" stroke-linejoin="round"/>
+<circle cx="47" cy="53" r="5" fill="#183c57"/><circle cx="47" cy="53" r="2" fill="#85d4ff"/>
+<g transform="rotate(19 57 29)"><rect x="28" y="15" width="59" height="25" rx="6" fill="url(#paper)" stroke="#9cbdd3"/>
+<rect x="72" y="15" width="19" height="25" rx="8" fill="url(#ink)"/>
+<ellipse cx="83" cy="27.5" rx="5.6" ry="8" fill="url(#blue)"/><ellipse cx="84" cy="27.5" rx="3" ry="5" fill="#083451"/>
+<circle cx="85" cy="25" r="1.5" fill="white"/><path d="M24 20l5-9h65l-4 9Z" fill="url(#blue)"/><path d="M35 32h13" stroke="#709ab8" stroke-width="2" stroke-dasharray="2 2"/></g>
+</svg>
