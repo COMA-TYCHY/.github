@@ -1,0 +1,3 @@
+# Instrukcje dla agentów
+
+To publiczne repozytorium techniczne. Odczyt i analiza nie wymagają potwierdzenia. Przed pierwszą zmianą sprawdź rolę na podstawie uwierzytelnionego konta GitHub według wewnętrznych zasad organizacji (sekcja „Technical Lead” w `governance/access-and-identity.md` z zatwierdzonego main Engineering). Technical Lead pracuje bez dodatkowego pytania. Pozostałe osoby, także gdy nie udało się potwierdzić roli, zapytaj raz „Czy na pewno chcesz wprowadzić wskazane zmiany w publicznym repozytorium technicznym organizacji?”. Po potwierdzeniu kontynuuj w uzgodnionym zakresie. Bez potwierdzenia kontynuuj tylko odczyt i niezależne prace. Nie publikuj danych prywatnych. Zachowaj wymagane uprawnienia i zasady publikacji.
