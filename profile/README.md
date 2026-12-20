@@ -27,7 +27,7 @@
 </details>
 
 <details>
-  <summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/COMA-TYCHY/.github/main/profile/category-registers-dark.svg"><img src="https://raw.githubusercontent.com/COMA-TYCHY/.github/main/profile/category-registers.svg" width="93%" align="middle" alt="Drukarki fiskalne / Kasy fiskalne (5)"></picture></summary>
+  <summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/COMA-TYCHY/.github/main/profile/category-registers-dark.svg"><img src="https://raw.githubusercontent.com/COMA-TYCHY/.github/main/profile/category-registers.svg" width="93%" align="middle" alt="Drukarki i kasy fiskalne (5)"></picture></summary>
 
   <table width="100%">
     <tr>
@@ -58,14 +58,14 @@
   </table>
 </details>
 
-<p align="center"><strong><a href="https://coma.tychy.pl/rozwiazania/">Sprawdź nasz katalog rozwiązań ↗</a></strong></p>
+<p align="center"><strong><a href="https://coma.tychy.pl/rozwiazania/">Katalog rozwiązań</a></strong></p>
 
 ## Kontakt
 
 <p align="center">
-  <strong><a href="https://coma.tychy.pl/">coma.tychy.pl</a> &nbsp; · &nbsp; 32 428-12-12</strong>
+  <strong><a href="https://coma.tychy.pl/">coma.tychy.pl</a><br>32 428-12-12</strong>
 </p>
 <p align="center">
-  <a href="mailto:handel@coma.tychy.pl">Dział handlowy</a> (wew. 2) &nbsp; · &nbsp;
+  <a href="mailto:handel@coma.tychy.pl">Dział handlowy</a> (wew. 2)<br>
   <a href="mailto:serwis@coma.tychy.pl">Serwis</a> (wew. 1)
 </p>
